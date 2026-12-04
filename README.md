@@ -58,9 +58,9 @@
 
 <section align="center">
 <hr />
-Last update on Thu Dec 03 2026
+Last update on Fri Dec 04 2026
 
-**29 day before 2027 ⏱** days before new years
+**28 day before 2027 ⏱** days before new years
 
-🤖 This README.md is updated with cruelty, by Zbot ❤️
+🤖 This README.md is updated with horror, by Zbot ❤️
 </section>
