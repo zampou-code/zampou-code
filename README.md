@@ -60,7 +60,7 @@
 <hr />
 Last update on Wed Dec 16 2026
 
-**16 day before 2027 ⏱** days before new years
+**15 day before 2027 ⏱** days before new years
 
 🤖 This README.md is updated with wickedness, by Zbot ❤️
 </section>
